@@ -33,9 +33,9 @@ Code the most of this learning method and not all just how i could
 |------------------| ------------------------ |-----------|
 | **Supervised**   | `1- Linear Regression`   | `Done`    | 
 |                  | `2- Logistic Regression` | `Done`    |
-|                  | `3- SVM`                 | `Not Yet` |
+|                  | `3- SVM`                 | `Done` |
 |                  | `4- Desecion Tree`       | `Done`    |
-|                  | `5- KNN`                 | `Not Yet` |
+|                  | `5- KNN`                 | `Done` |
 |                  | `6- Naive Bayes`         | `Not Yet` | 
 |                  | `7- PCA`                 | `Not Yet` |
 |                  | `8- Deep Nural Network`  | `Not Yet` |
